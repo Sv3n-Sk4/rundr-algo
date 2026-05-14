@@ -1,0 +1,26 @@
+{
+  "name": "rundr-algo",
+  "version": "0.1.0",
+  "description": "Algorithmic modules powering RUNDR — POI-biased running loop generation, directional overlap detection, intelligent anchor selection. Pure TypeScript, zero runtime dependencies.",
+  "keywords": [
+    "running",
+    "routing",
+    "loop",
+    "openstreetmap",
+    "openrouteservice",
+    "scoring",
+    "scenic",
+    "algorithm"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "author": "Hadrien Hubert (DE.H.VS)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sv3n-Sk4/rundr-algo.git"
+  },
+  "homepage": "https://rundr.me",
+  "bugs": {
+    "url": "https://github.com/Sv3n-Sk4/rundr-algo/issues"
+  }
+}
